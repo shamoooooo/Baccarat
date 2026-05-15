@@ -5,7 +5,6 @@ public class BaccDemo {
        Scanner input = new Scanner(System.in);
         int bankRoll, startingBank, bet;
 
-
        System.out.println("Would you like to play a hand of baccarat?" +
                 "\nEnter Yes to play");
         String ans = input.nextLine();
